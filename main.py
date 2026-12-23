@@ -7,8 +7,8 @@ Deterministic, no network, no randomness: every run writes the same line.
 import os
 
 ENTRY = (
-    "Someone blamed my 'old hydraulics' for a fart and mashed Close Door "
-    "11 times; I run on steel cables, so I stopped between 7 and 8 for defamation."
+    "One silent fart, a muttered 'old hydraulics,' and 11 Close Door hits; "
+    "I run on steel cables, so I stopped between 7 and 8 for defamation."
 )
 
 
